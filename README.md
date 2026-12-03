@@ -2,7 +2,7 @@
 
 A practice with one offer. Who it is for, what a first hour is, and three essays.
 
-This repository is the Office Hours template for SiteMill. The folder name `office-hours` is the template id. The release tag `v1.0.1` is the template version. It is not the SiteMill app version.
+This repository is the Office Hours template for SiteMill. The folder name `office-hours` is the template id. The release tag `v1.1.0` is the template version. It is not the SiteMill app version.
 
 It is a free template. The files are public so SiteMill can download a tag. They are not offered under an open-source licence.
 

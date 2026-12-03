@@ -4,8 +4,8 @@
       "id": "singleton",
       "values": {
         "name": "Office Hours",
-        "line": "One offer",
-        "who": "An hour, for a person who is already doing the work and wants a second mind on it.",
+        "line": "Sixty pounds an hour",
+        "who": "Bring the work. We spend the hour on it.",
         "hero": {
           "path": "media/cf/cf516b587c8fae455555e092c71ec3c17174a49c0ac184c84ad4d5887ae481de.jpg",
           "alt": "A desk at a tall window."
