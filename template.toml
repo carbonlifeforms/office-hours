@@ -1,7 +1,7 @@
 title = "Office Hours"
 author = "SiteMill"
 source = "https://github.com/carbonlifeforms/office-hours"
-release = "v1.0.0"
+release = "v1.0.1"
 order = 26
 tags = ["practice"]
 screenshots = ["screenshots/home.jpg"]
