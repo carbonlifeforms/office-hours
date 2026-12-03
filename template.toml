@@ -1,0 +1,11 @@
+title = "Office Hours"
+author = "SiteMill"
+source = "https://github.com/carbonlifeforms/office-hours"
+release = "v1.0.0"
+order = 26
+tags = ["practice"]
+screenshots = ["screenshots/home.jpg"]
+
+description = """
+A practice with one offer. Who it is for, what a first hour is, and three essays.
+"""

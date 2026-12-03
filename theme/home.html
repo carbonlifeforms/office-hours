@@ -1,0 +1,19 @@
+{{ $home := .Site.Plugins.front.home }}
+{{ $posts := .Site.Plugins.posts.posts }}
+<section class="essays">
+  <div>
+    <p class="kicker">{{ $home.line }}</p>
+    <h1>{{ $home.name }}</h1>
+    <p class="who">{{ $home.who }}</p>
+    <ol>
+      {{ range $posts }}
+      <li>
+        <a href="{{ .url }}">{{ .title }}</a>
+        <span>{{ .published_at | date "2 January 2006" }}</span>
+        <p>{{ .summary }}</p>
+      </li>
+      {{ end }}
+    </ol>
+  </div>
+  {{ with $home.hero }}<figure><img src="{{ .url }}" alt="{{ .alt }}"></figure>{{ end }}
+</section>

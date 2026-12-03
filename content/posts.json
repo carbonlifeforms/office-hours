@@ -1,0 +1,42 @@
+{
+  "collections": {
+    "posts": [
+      {
+        "id": "first",
+        "values": {
+          "title": "The first hour",
+          "slug": "first",
+          "published_at": "2026-11-02T09:00:00Z",
+          "section": "Essay",
+          "summary": "It is a conversation with a clock on it.",
+          "body": "The first hour is for finding out whether this is the right room. You talk. I ask what you have already tried. At the end we both know if there will be a second hour.\n\nThere is no form to fill in before you come.",
+          "status": "published"
+        }
+      },
+      {
+        "id": "who",
+        "values": {
+          "title": "Who it is for",
+          "slug": "who",
+          "published_at": "2026-10-12T09:00:00Z",
+          "section": "Essay",
+          "summary": "People who have a piece of work and want a second mind on it.",
+          "body": "It is for a person who is already doing the thing. A practice, a small firm, a project that has gone past the first excitement.\n\nIt is a poor fit if you want someone to do the work for you. I will not.",
+          "status": "published"
+        }
+      },
+      {
+        "id": "leave",
+        "values": {
+          "title": "On leaving",
+          "slug": "leave",
+          "published_at": "2026-09-20T09:00:00Z",
+          "section": "Essay",
+          "summary": "Most of the useful part happens after you have gone.",
+          "body": "We stop at the hour. I write down what we said, in a page, and you have it the same day. What you do with it is the work.",
+          "status": "published"
+        }
+      }
+    ]
+  }
+}
